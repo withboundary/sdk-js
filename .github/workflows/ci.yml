@@ -25,7 +25,7 @@ jobs:
         # rolldown) already use Node-20-only APIs (`node:util.styleText`).
         node: [20, 22, 24]
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       # No `version:` — pnpm is pinned via `packageManager` in package.json
       # so the two sources can't disagree.
